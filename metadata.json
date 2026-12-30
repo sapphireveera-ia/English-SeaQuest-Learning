@@ -1,0 +1,6 @@
+{
+  "name": "Owly Game Maker - Generator Game Bahasa Inggris SD",
+  "description": "Generator game belajar bahasa Inggris interaktif untuk guru SD di Indonesia. Ubah materi atau topik jadi 8 game seru siap main bersama Owly.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
